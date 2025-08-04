@@ -8,7 +8,7 @@ The script automatic\_MD.py relies on the libraries MD\_library.py and MD\_auxil
 
 
 
-The structure of the script is at a script in windows-python calls a software installed n linux-wsl. More wsl instances allow for he parallelization of the process.
+The structure of the script is at a script in windows-python calls a software installed on linux-wsl. More wsl instances allow for he parallelization of the process.
 
 
 
