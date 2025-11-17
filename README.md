@@ -1,6 +1,6 @@
 # mass-determination
 
-Code in windows-python that allows to perform automatic asteroid mass determination with the deflection method using non-interactive Find\_orb (https://github.com/Bill-Gray/find\_orb)
+Code in windows-python that allows to perform automatic asteroid mass determination with the deflection method using non-interactive Find\_orb ([https://github.com/Bill-Gray/find\_orb](https://github.com/Bill-Gray/find_orb))
 
 
 
